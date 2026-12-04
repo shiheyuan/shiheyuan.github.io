@@ -58,6 +58,7 @@ Heyuan Shi received the B.S. degree in School of Information Science and Enginee
 
 ### PC Member
 
+- FSE 2027
 - DAC 2027
 - FM 2024
 - RTCSA 2024, 2025, 2026
